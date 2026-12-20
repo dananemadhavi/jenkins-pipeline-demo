@@ -13,6 +13,15 @@ pipeline {
                 sh 'ls -la'
             }
         }
+        
+        stage('System Info') {
+            steps {
+                sh 'hostname'
+                sh 'whoami'
+                sh 'pwd'
+            }
+        }
+
 
         stage('Build') {
             steps {
