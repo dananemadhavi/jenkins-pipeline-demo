@@ -1,6 +1,6 @@
 #!/bin/bash
 echo "Running Application Tests"
-if [-f "version.txt" ]; then
+if [ -f "version.txt" ]; then
 echo "TEST PASSED: version.txt exists"
 exit 0
 else
